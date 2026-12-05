@@ -1,0 +1,3 @@
+# One "regex | label" per line. Text matching a regex fails the file (case-insensitive).
+\b\d{10}\b | 10-digit number (possible internal ID)
+\bDRAFT ONLY\b | draft watermark text left in the file
